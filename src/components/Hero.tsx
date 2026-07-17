@@ -20,7 +20,7 @@ export default function Hero() {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
       {/* Particles effect overlay */}
-      <div className="absolute inset-0 z-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-10 mix-blend-screen" />
+      <div className="absolute inset-0 z-0 bg-white/5 opacity-10 mix-blend-screen" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 w-full">
         <div className="flex flex-col items-start text-left">
